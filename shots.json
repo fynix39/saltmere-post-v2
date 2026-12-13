@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?auto=cover&seed=salt-418" },
+  { "name": "2-map.jpg", "query": "?auto=map&seed=salt-418" },
+  { "name": "3-reward.jpg", "query": "?auto=reward&seed=salt-418" },
+  { "name": "4-boss.jpg", "query": "?auto=boss&seed=salt-26" }
+]
